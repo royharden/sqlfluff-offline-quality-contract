@@ -1,0 +1,6 @@
+{
+  "upstream_sha": "d4b0d74593a3f4571fc6bcfda3df44f21695d347",
+  "archive_sha256": "a6c51e892c7e8434e726c76cfc3d5e0db7c4e0d61c5e67b0de3d566ff2371fc4",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.3"
+}

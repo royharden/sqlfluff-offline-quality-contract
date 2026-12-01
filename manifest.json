@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "fixtures": [
+    {"id": "damaged-documented", "file": "damaged.sql", "dialect": "ansi", "expected": "parse_error"},
+    {"id": "clean-filter", "file": "clean_filter.sql", "dialect": "ansi", "expected": "clean"},
+    {"id": "clean-documented", "file": "clean.sql", "dialect": "ansi", "expected": "clean"},
+    {"id": "damaged-filter", "file": "damaged_filter.sql", "dialect": "ansi", "expected": "parse_error"}
+  ]
+}
